@@ -1,0 +1,163 @@
+/* ==========================================================================
+   STREAMING · Tienda (WooCommerce) en modo oscuro
+   Plantillas clásicas y bloques de carrito y pago.
+   ========================================================================== */
+
+.st.woocommerce-page .site-main,
+.st.woocommerce .site-main { padding: 28px var(--st-margen) 48px; max-width: 1600px; margin-inline: auto; }
+
+.st .woocommerce-products-header__title,
+.st .product_title,
+.st.woocommerce-page .entry-title { font-size: clamp(1.8rem, 3.4vw, 2.8rem); font-weight: 800; }
+
+.st .woocommerce-breadcrumb { color: var(--st-texto3); font-size: .88rem; margin-bottom: 14px; }
+.st .woocommerce-breadcrumb a { color: var(--st-texto2); }
+
+/* Precios: texto claro; el ámbar queda para la acción. */
+.st .price, .st .woocommerce-Price-amount { color: var(--st-texto); font-weight: 700; }
+.st .price del { color: var(--st-texto3); font-weight: 400; }
+.st .price ins { text-decoration: none; }
+
+/* Botones de WooCommerce = .st-btn */
+.st .woocommerce a.button, .st .woocommerce button.button, .st .woocommerce input.button,
+.st.woocommerce a.button, .st.woocommerce button.button, .st .wc-block-components-button:not(.is-link),
+.st .wp-element-button, .st .wc-block-cart__submit-button, .st .wc-block-components-checkout-place-order-button {
+	display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+	min-height: 46px; padding: 0 20px;
+	border: 0; border-radius: var(--st-radio);
+	background: rgba(242, 244, 248, .14);
+	color: var(--st-texto);
+	font: 600 .98rem/1 var(--st-f-texto);
+	text-decoration: none; text-transform: none; letter-spacing: normal;
+	transition: background-color .2s, transform .2s var(--st-curva), filter .2s;
+}
+.st .woocommerce a.button:hover, .st .woocommerce button.button:hover, .st.woocommerce a.button:hover, .st.woocommerce button.button:hover { background: rgba(242, 244, 248, .24); color: var(--st-texto); }
+
+/* Acción principal: añadir al carrito, ir a pagar, realizar el pedido. [H4] */
+.st .woocommerce button.button.alt, .st .woocommerce a.button.alt, .st.woocommerce button.button.alt, .st.woocommerce a.button.alt,
+.st .single_add_to_cart_button, .st .checkout-button, .st #place_order,
+.st .wc-block-cart__submit-button, .st .wc-block-components-checkout-place-order-button {
+	background: var(--st-acento); color: var(--st-acento-tinta);
+}
+.st .woocommerce button.button.alt:hover, .st .woocommerce a.button.alt:hover, .st .single_add_to_cart_button:hover, .st .checkout-button:hover, .st #place_order:hover,
+.st .wc-block-cart__submit-button:hover, .st .wc-block-components-checkout-place-order-button:hover {
+	background: var(--st-acento); color: var(--st-acento-tinta); filter: brightness(1.07); transform: translateY(-1px);
+}
+.st .woocommerce .button.loading { opacity: .6; }
+
+/* ---------- Listado de productos ---------- */
+
+.st ul.products { display: grid; grid-template-columns: repeat(auto-fill, minmax(clamp(150px, 40vw, 240px), 1fr)); gap: 28px 16px; margin: 0; padding: 0; }
+.st ul.products::before, .st ul.products::after { display: none; }
+.st.woocommerce ul.products li.product, .st .woocommerce ul.products li.product {
+	width: auto; float: none; margin: 0;
+	display: flex; flex-direction: column;
+	padding: 0; background: none;
+}
+.st ul.products li.product a img {
+	margin: 0 0 12px;
+	border-radius: var(--st-radio);
+	background: var(--st-sup);
+	aspect-ratio: 1; object-fit: cover;
+	transition: transform .28s var(--st-curva), box-shadow .28s;
+}
+.st ul.products li.product a:hover img { transform: translateY(-3px); box-shadow: var(--st-sombra); }
+.st ul.products li.product .woocommerce-loop-product__title { color: var(--st-texto); font-size: 1rem; font-weight: 600; padding: 0; margin-bottom: 4px; }
+.st ul.products li.product .price { margin-bottom: 12px; font-size: .98rem; }
+.st ul.products li.product .button { margin-top: auto; align-self: flex-start; }
+.st .woocommerce-loop-product__link { text-decoration: none; }
+
+.st span.onsale, .st .wc-block-components-product-sale-badge {
+	min-width: 0; min-height: 0; padding: 5px 8px; line-height: 1;
+	border-radius: 4px;
+	background: var(--st-acento); color: var(--st-acento-tinta);
+	font-size: .7rem; font-weight: 800; letter-spacing: .06em; text-transform: uppercase;
+	top: 10px; left: 10px; right: auto; margin: 0;
+}
+
+.st .woocommerce-result-count { color: var(--st-texto3); }
+.st .woocommerce-ordering select, .st select.orderby { background: var(--st-sup); color: var(--st-texto); border: 1px solid var(--st-borde); border-radius: var(--st-radio-s); padding: 10px 12px; }
+
+/* ---------- Producto ---------- */
+
+.st div.product { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(24px, 5vw, 64px); }
+.st div.product div.images, .st div.product div.summary { width: auto; float: none; margin: 0; }
+.st div.product .woocommerce-tabs, .st div.product .related, .st div.product .upsells { grid-column: 1 / -1; }
+.st div.product div.images img { border-radius: var(--st-radio); }
+.st div.product .woocommerce-product-details__short-description { color: var(--st-texto2); }
+.st div.product form.cart { display: flex; flex-wrap: wrap; gap: 12px; margin: 22px 0; }
+.st .quantity .qty { width: 72px; min-height: 46px; background: var(--st-sup); color: var(--st-texto); border: 1px solid var(--st-borde); border-radius: var(--st-radio-s); text-align: center; }
+.st .st-producto-titulo a { color: var(--st-texto); text-decoration: underline; text-underline-offset: 3px; }
+.st .product_meta { color: var(--st-texto3); font-size: .9rem; }
+.st .product_meta a { color: var(--st-texto2); }
+@media (max-width: 759px) { .st div.product { grid-template-columns: 1fr; } }
+
+.st .woocommerce-tabs ul.tabs { display: flex; gap: 6px; padding: 0; margin: 0 0 18px; border-bottom: 1px solid var(--st-borde); }
+.st .woocommerce-tabs ul.tabs::before, .st .woocommerce-tabs ul.tabs li::before, .st .woocommerce-tabs ul.tabs li::after { display: none; }
+.st .woocommerce-tabs ul.tabs li { background: none; border: 0; margin: 0; padding: 0; border-radius: 0; }
+.st .woocommerce-tabs ul.tabs li a { display: block; padding: 12px 14px; color: var(--st-texto2); font-weight: 600; }
+.st .woocommerce-tabs ul.tabs li.active a { color: var(--st-texto); box-shadow: inset 0 -2px 0 var(--st-acento); }
+.st .woocommerce-Tabs-panel { color: var(--st-texto2); }
+
+/* ---------- Formularios ---------- */
+
+.st .woocommerce form .form-row input.input-text, .st .woocommerce form .form-row textarea, .st .woocommerce form .form-row select,
+.st .woocommerce-input-wrapper input, .st .select2-container .select2-selection,
+.st .wc-block-components-text-input input, .st .wc-block-components-textarea, .st .wc-blocks-components-select__select, .st .wc-block-components-combobox .wc-block-components-combobox-control input {
+	background: var(--st-sup); color: var(--st-texto);
+	border: 1px solid var(--st-borde); border-radius: var(--st-radio-s);
+	min-height: 46px; padding: 10px 12px;
+}
+.st .woocommerce form .form-row input.input-text:focus, .st .wc-block-components-text-input input:focus { border-color: var(--st-texto2); outline: none; box-shadow: 0 0 0 3px rgba(255, 176, 32, .35); }
+.st .woocommerce form .form-row label, .st .wc-block-components-text-input label { color: var(--st-texto2); }
+.st .select2-container--default .select2-selection--single .select2-selection__rendered { color: var(--st-texto); line-height: 26px; }
+.st .select2-dropdown { background: var(--st-sup); color: var(--st-texto); border-color: var(--st-borde); }
+.st .woocommerce form .form-row .required { color: var(--st-acento); text-decoration: none; }
+/* [H9] errores en el campo, en texto claro */
+.st .woocommerce form .form-row.woocommerce-invalid input.input-text { border-color: #FF7A7A; }
+
+/* ---------- Avisos ---------- */
+
+.st .woocommerce-message, .st .woocommerce-info, .st .woocommerce-error, .st .wc-block-components-notice-banner {
+	background: var(--st-sup); color: var(--st-texto);
+	border: 1px solid var(--st-borde); border-left: 4px solid var(--st-ok);
+	border-radius: var(--st-radio-s);
+	padding: 14px 16px 14px 48px;
+}
+.st .woocommerce-info { border-left-color: var(--st-texto2); }
+.st .woocommerce-error, .st .wc-block-components-notice-banner.is-error { border-left-color: #FF7A7A; }
+.st .woocommerce-message::before, .st .woocommerce-info::before, .st .woocommerce-error::before { color: inherit; top: 14px; left: 16px; }
+.st .woocommerce-message a.button, .st .woocommerce-info a.button { min-height: 36px; }
+
+/* ---------- Carrito y pago ---------- */
+
+.st table.shop_table { border: 1px solid var(--st-borde); border-radius: var(--st-radio); border-collapse: separate; background: var(--st-sup); color: var(--st-texto); }
+.st table.shop_table th, .st table.shop_table td { border-color: var(--st-borde); padding: 14px; }
+.st table.shop_table img { width: 64px; border-radius: var(--st-radio-s); }
+.st table.shop_table a { color: var(--st-texto); }
+.st .woocommerce a.remove { color: var(--st-texto2) !important; }
+.st .woocommerce a.remove:hover { background: rgba(255, 122, 122, .2); color: #FF7A7A !important; }
+.st .cart_totals h2, .st #order_review_heading, .st .woocommerce-billing-fields h3 { font-size: 1.3rem; }
+.st #add_payment_method #payment, .st .woocommerce-checkout #payment { background: var(--st-sup); border-radius: var(--st-radio); }
+.st .woocommerce-checkout #payment div.payment_box { background: var(--st-sup2); color: var(--st-texto2); }
+.st .woocommerce-checkout #payment div.payment_box::before { border-bottom-color: var(--st-sup2); }
+
+/* Bloques de carrito y pago */
+.st .wc-block-cart, .st .wc-block-checkout { color: var(--st-texto); }
+.st .wc-block-components-sidebar, .st .wc-block-components-totals-wrapper, .st .wc-block-components-panel { border-color: var(--st-borde); }
+.st .wc-block-cart-items, .st .wc-block-cart-items td, .st .wc-block-cart-items th { border-color: var(--st-borde) !important; }
+.st .wc-block-components-product-name { color: var(--st-texto); }
+.st .wc-block-components-product-metadata, .st .wc-block-components-totals-item__description { color: var(--st-texto2); }
+.st .wc-block-components-quantity-selector { border-color: var(--st-borde); border-radius: var(--st-radio-s); }
+.st .wc-block-components-quantity-selector input, .st .wc-block-components-quantity-selector button { color: var(--st-texto); background: transparent; }
+.st .wc-block-components-radio-control__option, .st .wc-block-components-radio-control-accordion-option { background: var(--st-sup); border-color: var(--st-borde); }
+.st .wc-block-components-checkbox .wc-block-components-checkbox__input[type=checkbox] { background: var(--st-sup); border-color: var(--st-texto3); }
+.st .wc-block-components-checkbox .wc-block-components-checkbox__mark { fill: var(--st-acento); }
+
+/* ---------- Mi cuenta ---------- */
+
+.st .woocommerce-MyAccount-navigation ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
+.st .woocommerce-MyAccount-navigation a { display: block; padding: 10px 14px; border-radius: var(--st-radio-s); color: var(--st-texto2); text-decoration: none; font-weight: 600; }
+.st .woocommerce-MyAccount-navigation a:hover { background: var(--st-sup); color: var(--st-texto); }
+.st .woocommerce-MyAccount-navigation .is-active a { background: var(--st-sup2); color: var(--st-texto); box-shadow: inset 3px 0 0 var(--st-acento); }
+.st .woocommerce-MyAccount-content { color: var(--st-texto2); }

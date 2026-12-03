@@ -1,0 +1,15 @@
+/*
+Theme Name:   STREAMING · Tema hijo
+Theme URI:    https://example.com/
+Description:  Tema hijo de Hello Elementor para una plataforma de streaming (películas, series y documentales) con tienda WooCommerce. Catálogo propio, filas deslizables, portada con tráiler, Mi lista, Top 10 y carrito en la cabecera. Los estilos están en assets/css/.
+Author:       Equipo del proyecto
+Template:     hello-elementor
+Version:      0.1.0
+Requires at least: 6.4
+Requires PHP: 7.4
+Text Domain:  streaming
+License:      GNU General Public License v2 or later
+License URI:  https://www.gnu.org/licenses/gpl-2.0.html
+*/
+
+/* Los estilos del sitio están en assets/css/streaming.css y assets/css/tienda.css. */

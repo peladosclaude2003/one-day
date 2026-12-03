@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0B0E14">
+<title>Ceniza · Estrena (prototipo)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap">
+<style>*,*::before,*::after{box-sizing:border-box}body{margin:0}img{max-width:100%;height:auto}.screen-reader-text{clip:rect(1px,1px,1px,1px);height:1px;overflow:hidden;position:absolute!important;width:1px;word-wrap:normal!important}</style>
+<link rel="stylesheet" href="../tema/streaming-hijo/assets/css/streaming.css">
+<link rel="stylesheet" href="../tema/streaming-hijo/assets/css/tienda.css">
+</head>
+<body class="st st-con-portada single-titulo">
+<svg xmlns="http://www.w3.org/2000/svg" class="st-sprite" aria-hidden="true" focusable="false" style="position:absolute;width:0;height:0;overflow:hidden"><symbol id="st-i-play" viewBox="0 0 24 24"><path d="M7 4.8v14.4a1 1 0 0 0 1.5.86l11.6-7.2a1 1 0 0 0 0-1.72L8.5 3.94A1 1 0 0 0 7 4.8Z" fill="currentColor"/></symbol><symbol id="st-i-pausa" viewBox="0 0 24 24"><rect x="6" y="4.5" width="4" height="15" rx="1" fill="currentColor"/><rect x="14" y="4.5" width="4" height="15" rx="1" fill="currentColor"/></symbol><symbol id="st-i-mas" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 5v14M5 12h14"/></symbol><symbol id="st-i-ok" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="m5 12.5 4.5 4.5L19 7.5"/></symbol><symbol id="st-i-info" viewBox="0 0 24 24"><circle fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" cx="12" cy="12" r="9"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 11v5.5M12 7.6v.1"/></symbol><symbol id="st-i-abajo" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="m6 9.5 6 6 6-6"/></symbol><symbol id="st-i-izq" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="m14.5 5.5-6.5 6.5 6.5 6.5"/></symbol><symbol id="st-i-der" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="m9.5 5.5 6.5 6.5-6.5 6.5"/></symbol><symbol id="st-i-buscar" viewBox="0 0 24 24"><circle fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" cx="11" cy="11" r="6.5"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="m20 20-4.2-4.2"/></symbol><symbol id="st-i-carrito" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M3.5 4.5h2.2l2.1 10.2a1.6 1.6 0 0 0 1.6 1.3h7.9a1.6 1.6 0 0 0 1.6-1.2l1.6-6.3H6.6"/><circle cx="10" cy="19.6" r="1.4" fill="currentColor"/><circle cx="17" cy="19.6" r="1.4" fill="currentColor"/></symbol><symbol id="st-i-usuario" viewBox="0 0 24 24"><circle fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" cx="12" cy="8.5" r="3.8"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4.8 20a7.2 7.2 0 0 1 14.4 0"/></symbol><symbol id="st-i-inicio" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 10.5 12 4l8 6.5V19a1 1 0 0 1-1 1h-4.5v-5.5h-5V20H5a1 1 0 0 1-1-1Z"/></symbol><symbol id="st-i-lista" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 4.5h12a1 1 0 0 1 1 1v14.2l-7-4.2-7 4.2V5.5a1 1 0 0 1 1-1Z"/></symbol><symbol id="st-i-tienda" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4.5 9h15l-1.2 10.2a1 1 0 0 1-1 .8H6.7a1 1 0 0 1-1-.8Z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M8.5 9V7.5a3.5 3.5 0 0 1 7 0V9"/></symbol><symbol id="st-i-menu" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h16"/></symbol><symbol id="st-i-cerrar" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="m6 6 12 12M18 6 6 18"/></symbol></svg><a class="skip-link screen-reader-text" href="#content">Saltar al contenido</a>
+<header class="st-cab" data-st-cab>
+	<div class="st-cab__in">
+		<div class="st-cab__marca">
+							<a class="st-logo" href="index.html" rel="home">Estrena</a>
+					</div>
+
+		<nav class="st-cab__nav" aria-label="Principal">
+			<ul class="st-menu"><li><a href="index.html">Inicio</a></li><li><a href="formato-pelicula.html">Películas</a></li><li><a href="formato-serie.html">Series</a></li><li><a href="formato-documental.html">Documentales</a></li><li><a href="mi-lista.html">Mi lista</a></li><li><a href="tienda.html">Tienda</a></li></ul>		</nav>
+
+		<div class="st-cab__acciones">
+			<button type="button" class="st-cab__ico" data-st-abrir-busqueda aria-expanded="false" aria-controls="st-busqueda" aria-keyshortcuts="/">
+				<svg class="st-i" aria-hidden="true"><use href="#st-i-buscar"/></svg>
+				<span class="screen-reader-text">Buscar</span>
+			</button>
+							<a class="st-cab__ico st-solo-escritorio" href="mi-lista.html">
+					<svg class="st-i" aria-hidden="true"><use href="#st-i-lista"/></svg>
+					<span class="screen-reader-text">Mi lista</span>
+					<span class="st-lista-n" data-st-lista-n hidden></span>
+				</a>
+						<a class="st-cab__ico st-carrito" href="carrito.html" aria-label="Carrito: 0 artículos"><svg class="st-i" aria-hidden="true"><use href="#st-i-carrito"/></svg><span class="st-carrito__n" hidden>0</span></a>							<a class="st-cab__ico st-solo-escritorio" href="cuenta.html">
+					<svg class="st-i" aria-hidden="true"><use href="#st-i-usuario"/></svg>
+					<span class="screen-reader-text">Ingresar</span>
+				</a>
+					</div>
+	</div>
+
+	<div class="st-busqueda" id="st-busqueda" hidden>
+		<form class="st-busqueda__form" role="search" method="get" action="index.html">
+			<label class="screen-reader-text" for="st-busqueda-campo">Buscar películas, series, documentales o productos</label>
+			<svg class="st-i" aria-hidden="true"><use href="#st-i-buscar"/></svg>
+			<input type="search" id="st-busqueda-campo" name="s" value="" placeholder="Títulos, géneros, personas…" autocomplete="off" enterkeyhint="search">
+			<button type="button" class="st-cab__ico" data-st-cerrar-busqueda>
+				<svg class="st-i" aria-hidden="true"><use href="#st-i-cerrar"/></svg>
+				<span class="screen-reader-text">Cerrar la búsqueda</span>
+			</button>
+		</form>
+	</div>
+</header>
+<main id="content" class="site-main st-main st-ficha">
+	<section class="st-portada st-portada--ficha" aria-label="Ceniza"><div class="st-portada__diapo is-activa" role="group" aria-roledescription="diapositiva" aria-label="1 de 1">
+			<div class="st-portada__fondo st-portada__fondo--vacio" style="--st-h:17"></div>
+			<div class="st-portada__contenido">
+				<p class="st-portada__formato">Película · Drama</p>
+				<h1 class="st-portada__titulo">Ceniza</h1>
+				
+				<p class="st-meta"><span class="st-clasif" title="Mayores de 16 años"><span class="screen-reader-text">Clasificación: </span>+16</span><span class="st-meta__dato">2024</span><span class="st-meta__dato">2 h 4 min</span><span class="st-calidad">HD</span></p>
+				<p class="st-portada__sinopsis">Tras la erupción, una familia regresa a su hacienda para decidir si la reconstruye o la vende.</p>
+				<div class="st-portada__botones"><button type="button" class="st-btn st-btn--pri" data-st-trailer="https://www.youtube.com/watch?v=aqz-KE-bpKQ" data-st-titulo="Ceniza"><svg class="st-i" aria-hidden="true"><use href="#st-i-play"/></svg><span>Ver tráiler</span></button><a class="st-btn st-btn--sec add_to_cart_button ajax_add_to_cart" href="?add-to-cart=910" data-product_id="910" data-quantity="1" rel="nofollow" aria-label="Comprar · $7,99: Ceniza"><svg class="st-i" aria-hidden="true"><use href="#st-i-carrito"/></svg><span>Comprar · $7,99</span></a><button type="button" class="st-btn-lista st-ico" data-st-lista="111" aria-pressed="false" aria-label="Mi lista: Ceniza"><svg class="st-i st-i--mas" aria-hidden="true"><use href="#st-i-mas"/></svg><svg class="st-i st-i--ok" aria-hidden="true"><use href="#st-i-ok"/></svg></button></div>
+			</div>
+		</div></section>
+	<div class="st-contenedor st-ficha__cuerpo">
+		<div class="st-ficha__texto">
+						<h2 class="st-seccion-titulo">Sinopsis</h2>
+			<div class="st-prosa">
+				<p>Tras la erupción, una familia regresa a su hacienda para decidir si la reconstruye o la vende.</p><p>Texto de prueba: aquí va la sinopsis larga, sin revelar el final.</p>			</div>
+		</div>
+
+		<aside class="st-ficha__datos" aria-label="Datos del título">
+			<dl>
+									<div><dt>Formato</dt><dd>Película</dd></div>
+													<div><dt>Géneros</dt><dd>
+						<a href="genero-drama.html">Drama</a>					</dd></div>
+													<div><dt>Dirección</dt><dd>Nombre de prueba</dd></div>
+													<div><dt>Reparto</dt><dd>Actriz de prueba, Actor de prueba, Elenco de prueba</dd></div>
+													<div><dt>Clasificación</dt><dd>+16 · Mayores de 16 años</dd></div>
+							</dl>
+		</aside>
+	</div>
+
+	<section class="st-fila st-fila--poster" aria-labelledby="st-fila-15">
+			<div class="st-fila__cab">
+				<h2 class="st-fila__titulo" id="st-fila-15">Más como esto</h2>
+				<a class="st-fila__todo" href="genero-drama.html">Ver todo<svg class="st-i" aria-hidden="true"><use href="#st-i-der"/></svg></a>
+			</div>
+			<div class="st-fila__marco">
+				<button type="button" class="st-fila__flecha st-fila__flecha--ant" aria-label="Títulos anteriores" hidden><svg class="st-i" aria-hidden="true"><use href="#st-i-izq"/></svg></button>
+				<ul class="st-fila__pista" role="list"><li class="st-fila__item"><article class="st-card st-card--poster" data-st-id="117">
+			<a class="st-card__enlace" href="ver-senales.html"><div class="st-poster st-poster--vacio" style="--st-h:299" aria-hidden="true"><span class="st-poster__formato">Serie</span><span class="st-poster__titulo">Señales</span></div><span class="screen-reader-text">Señales</span></a>
+			<div class="st-card__info">
+				<div class="st-card__acciones"><button type="button" class="st-ico st-ico--play" data-st-trailer="https://www.youtube.com/watch?v=aqz-KE-bpKQ" data-st-titulo="Señales" aria-label="Ver tráiler de Señales"><svg class="st-i" aria-hidden="true"><use href="#st-i-play"/></svg></button><button type="button" class="st-btn-lista st-ico" data-st-lista="117" aria-pressed="false" aria-label="Mi lista: Señales"><svg class="st-i st-i--mas" aria-hidden="true"><use href="#st-i-mas"/></svg><svg class="st-i st-i--ok" aria-hidden="true"><use href="#st-i-ok"/></svg></button><a class="st-ico st-ico--mas-info" href="ver-senales.html" tabindex="-1" aria-hidden="true"><svg class="st-i"><use href="#st-i-abajo"/></svg></a></div>
+				<h3 class="st-card__titulo">Señales</h3>
+				<p class="st-meta"><span class="st-clasif" title="Mayores de 12 años"><span class="screen-reader-text">Clasificación: </span>+12</span><span class="st-meta__dato">2024</span><span class="st-meta__dato">2 temporadas</span><span class="st-meta__dato">Ciencia ficción, Drama</span><span class="st-calidad">HD</span></p>
+			</div>
+		</article></li><li class="st-fila__item"><article class="st-card st-card--poster" data-st-id="113">
+			<a class="st-card__enlace" href="ver-turno-de-noche.html"><div class="st-poster st-poster--vacio" style="--st-h:111" aria-hidden="true"><span class="st-poster__formato">Serie</span><span class="st-poster__titulo">Turno de Noche</span></div><span class="screen-reader-text">Turno de Noche</span></a>
+			<div class="st-card__info">
+				<div class="st-card__acciones"><button type="button" class="st-ico st-ico--play" data-st-trailer="https://www.youtube.com/watch?v=aqz-KE-bpKQ" data-st-titulo="Turno de Noche" aria-label="Ver tráiler de Turno de Noche"><svg class="st-i" aria-hidden="true"><use href="#st-i-play"/></svg></button><button type="button" class="st-btn-lista st-ico" data-st-lista="113" aria-pressed="false" aria-label="Mi lista: Turno de Noche"><svg class="st-i st-i--mas" aria-hidden="true"><use href="#st-i-mas"/></svg><svg class="st-i st-i--ok" aria-hidden="true"><use href="#st-i-ok"/></svg></button><a class="st-ico st-ico--mas-info" href="ver-turno-de-noche.html" tabindex="-1" aria-hidden="true"><svg class="st-i"><use href="#st-i-abajo"/></svg></a></div>
+				<h3 class="st-card__titulo">Turno de Noche</h3>
+				<p class="st-meta"><span class="st-clasif" title="Mayores de 16 años"><span class="screen-reader-text">Clasificación: </span>+16</span><span class="st-meta__dato">2026</span><span class="st-meta__dato">1 temporada</span><span class="st-meta__dato">Drama, Médico</span><span class="st-calidad">4K</span></p>
+			</div>
+		</article></li><li class="st-fila__item"><article class="st-card st-card--poster" data-st-id="103">
+			<a class="st-card__enlace" href="ver-ultimo-tren-a-riobamba.html"><div class="st-poster st-poster--vacio" style="--st-h:1" aria-hidden="true"><span class="st-poster__formato">Película</span><span class="st-poster__titulo">Último Tren a Riobamba</span></div><span class="st-etiqueta">Nuevo</span><span class="screen-reader-text">Último Tren a Riobamba</span></a>
+			<div class="st-card__info">
+				<div class="st-card__acciones"><button type="button" class="st-ico st-ico--play" data-st-trailer="https://www.youtube.com/watch?v=aqz-KE-bpKQ" data-st-titulo="Último Tren a Riobamba" aria-label="Ver tráiler de Último Tren a Riobamba"><svg class="st-i" aria-hidden="true"><use href="#st-i-play"/></svg></button><button type="button" class="st-btn-lista st-ico" data-st-lista="103" aria-pressed="false" aria-label="Mi lista: Último Tren a Riobamba"><svg class="st-i st-i--mas" aria-hidden="true"><use href="#st-i-mas"/></svg><svg class="st-i st-i--ok" aria-hidden="true"><use href="#st-i-ok"/></svg></button><a class="st-ico st-ico--mas-info" href="ver-ultimo-tren-a-riobamba.html" tabindex="-1" aria-hidden="true"><svg class="st-i"><use href="#st-i-abajo"/></svg></a></div>
+				<h3 class="st-card__titulo">Último Tren a Riobamba</h3>
+				<p class="st-meta"><span class="st-clasif" title="Mayores de 12 años"><span class="screen-reader-text">Clasificación: </span>+12</span><span class="st-meta__dato">2025</span><span class="st-meta__dato">1 h 58 min</span><span class="st-meta__dato">Drama, Aventura</span><span class="st-calidad">HD</span></p>
+			</div>
+		</article></li></ul>
+				<button type="button" class="st-fila__flecha st-fila__flecha--sig" aria-label="Más títulos" hidden><svg class="st-i" aria-hidden="true"><use href="#st-i-der"/></svg></button>
+			</div>
+		</section></main>
+	<footer class="st-pie">
+	<div class="st-pie__in">
+		<div class="st-pie__marca">
+			<a class="st-logo" href="index.html">Estrena</a>
+			<p>Películas, series y documentales para ver cuando usted quiera.</p>
+		</div>
+		<nav class="st-pie__nav" aria-label="Pie de página">
+			<ul class="st-pie__menu"><li><a href="index.html">Inicio</a></li><li><a href="formato-pelicula.html">Películas</a></li><li><a href="formato-serie.html">Series</a></li><li><a href="formato-documental.html">Documentales</a></li><li><a href="mi-lista.html">Mi lista</a></li><li><a href="tienda.html">Tienda</a></li></ul>		</nav>
+		<p class="st-pie__legal">&copy; 2026 Estrena</p>
+	</div>
+</footer>
+
+<nav class="st-barra" aria-label="Accesos rápidos">
+	<a href="index.html"><svg class="st-i" aria-hidden="true"><use href="#st-i-inicio"/></svg><span>Inicio</span></a>
+	<button type="button" data-st-abrir-busqueda aria-controls="st-busqueda" aria-expanded="false"><svg class="st-i" aria-hidden="true"><use href="#st-i-buscar"/></svg><span>Buscar</span></button>
+			<a href="mi-lista.html"><svg class="st-i" aria-hidden="true"><use href="#st-i-lista"/></svg><span>Mi lista</span></a>
+				<a href="tienda.html"><svg class="st-i" aria-hidden="true"><use href="#st-i-tienda"/></svg><span>Tienda</span></a>
+		<a href="carrito.html"><svg class="st-i" aria-hidden="true"><use href="#st-i-carrito"/></svg><span>Carrito</span></a>
+	</nav>
+
+<dialog class="st-modal" id="st-modal" aria-labelledby="st-modal-titulo">
+	<div class="st-modal__caja">
+		<div class="st-modal__cab">
+			<h2 class="st-modal__titulo" id="st-modal-titulo"></h2>
+			<button type="button" class="st-cab__ico" data-st-cerrar-modal>
+				<svg class="st-i" aria-hidden="true"><use href="#st-i-cerrar"/></svg>
+				<span class="screen-reader-text">Cerrar el tráiler</span>
+			</button>
+		</div>
+		<div class="st-modal__video"></div>
+	</div>
+</dialog>
+
+<div class="st-avisos" role="status" aria-live="polite"></div>
+
+<script>window.ST={"rest":"tarjetas.json","texto":{}};</script>
+<script src="../tema/streaming-hijo/assets/js/streaming.js"></script>
+</body>
+</html>
